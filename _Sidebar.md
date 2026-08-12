@@ -1,5 +1,4 @@
 ### Fern Platform Wiki
 
 - [[Home]]
-- **Meetings**
-  - [[Meetings]]
+- [[Meetings]]
