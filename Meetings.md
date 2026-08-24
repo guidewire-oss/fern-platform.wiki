@@ -1,5 +1,5 @@
 Here's the home page for meetings. We record notes for the biweekly Fern community meeting here.
 
 ## 2026
-- [[Meeting 2026-08-10]]
-- [[Meeting 2026-08-24]]
+- [Meeting 2026-08-10](Meeting-2026-08-10)
+- [Meeting 2026-08-24](Meeting-2026-08-24)
